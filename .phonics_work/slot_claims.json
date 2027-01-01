@@ -1,8 +1,4 @@
 {
- "2026-12-29T23:30:00Z": {
-  "claimed_at": "2026-12-29T19:45:37Z",
-  "repository": "dubbingfreefire1-web/abcd-videos"
- },
  "2026-12-30T07:30:00Z": {
   "claimed_at": "2026-12-30T03:46:31Z",
   "repository": "dubbingfreefire1-web/abcd-videos"
@@ -17,6 +13,10 @@
  },
  "2026-12-31T23:30:00Z": {
   "claimed_at": "2026-12-31T19:30:44Z",
+  "repository": "dubbingfreefire1-web/abcd-videos"
+ },
+ "2027-01-01T07:30:00Z": {
+  "claimed_at": "2027-01-01T03:31:45Z",
   "repository": "dubbingfreefire1-web/abcd-videos"
  }
 }
